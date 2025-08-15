@@ -1,0 +1,10 @@
+package com.example.demo.dto;
+
+public class UserRegister {
+
+	String fname;
+	String lname;
+	String email;
+	String password;
+	String phoneno;
+}

@@ -1,0 +1,21 @@
+package com.example.demo.entity;
+
+import java.util.Date;
+
+public class Movie {
+
+	int movieid;
+	
+	String title;
+	
+	String description;
+	
+	int duration;
+	
+	String lang;
+	
+	String genre;
+	
+	Date releasedate;
+	
+}

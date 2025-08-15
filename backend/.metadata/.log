@@ -1,0 +1,755 @@
+!SESSION 2025-08-15 11:26:11.468 -----------------------------------------------
+eclipse.buildId=4.35.0.202504180233
+java.version=21.0.6
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2025-08-15 11:27:50.838
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2025-08-15 11:27:51.671
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.29.0 (328) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2025-08-15 11:28:01.573
+!MESSAGE Logback config file: E:\movie-ticket booking\backend\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.0.20241001-1350.xml
+
+!ENTRY org.eclipse.ui 2 0 2025-08-15 11:28:02.994
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-08-15 11:28:02.994
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2025-08-15 11:28:03.521
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-08-15 11:28:03.521
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.mylyn.tasks.ui 2 0 2025-08-15 11:28:15.093
+!MESSAGE No search provider was registered. Tasks search is not available.
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-08-15 11:28:17.020
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\hp'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-08-15 13:16:16.020
+!MESSAGE Javadoc unavailable. Failed to obtain it.
+!STACK 0
+java.lang.InterruptedException
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:386)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2096)
+	at org.eclipse.lsp4e.jdt.LSJavaHoverProvider.getHoverInfo2(LSJavaHoverProvider.java:66)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:165)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:131)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavaEditorTextHoverProxy.getHoverInfo2(JavaEditorTextHoverProxy.java:89)
+	at org.eclipse.jface.text.TextViewerHoverManager$1.run(TextViewerHoverManager.java:155)
+
+!ENTRY org.eclipse.jface 2 0 2025-08-15 13:19:01.933
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2025-08-15 13:19:01.933
+!MESSAGE A conflict occurred for CTRL+R:
+Binding(CTRL+R,
+	ParameterizedCommand(Command(org.eclipse.debug.ui.commands.RunToLine,Run to Line,
+		Resume and break when execution reaches the current line,
+		Category(org.eclipse.debug.ui.category.run,Run/Debug,Run/Debug command category,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.debug.ui.commands.RunToLine"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.debug.ui.debugging,,,system)
+Binding(CTRL+R,
+	ParameterizedCommand(Command(org.springframework.ide.eclipse.boot.restart.commands.restart,Trigger Restart,
+		Restart Spring Boot Application,
+		Category(org.eclipse.debug.ui.category.run,Run/Debug,Run/Debug command category,true),
+		WorkbenchHandlerServiceHandler("org.springframework.ide.eclipse.boot.restart.commands.restart"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.debug.ui.console,,,system)
+
+!ENTRY org.eclipse.jface 2 0 2025-08-15 13:20:06.455
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2025-08-15 13:20:06.455
+!MESSAGE A conflict occurred for CTRL+SHIFT+T:
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.jdt.ui.navigate.open.type,Open Type,
+		Open a type in a Java editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.jdt.ui.navigate.open.type"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.lsp4e.symbolInWorkspace,Go to Symbol in Workspace,
+		,
+		Category(org.eclipse.lsp4e.category,Language Servers,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.lsp4e.symbolInWorkspace"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-08-15 13:20:49.504
+!MESSAGE Could not resolve completion items due to timeout after 500 milliseconds in `completionItem/resolve`
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.eclipse.lsp4e.operations.completion.LSCompletionProposal.resolveItem(LSCompletionProposal.java:398)
+	at org.eclipse.lsp4e.operations.completion.LSCompletionProposal.getAdditionalProposalInfo(LSCompletionProposal.java:364)
+	at org.eclipse.jface.text.contentassist.AdditionalInfoController$Timer$2$1.run(AdditionalInfoController.java:116)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-08-15 13:54:25.044
+!MESSAGE Timed out after waiting for 300ms for semantic tokens from Language Servers
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.eclipse.lsp4e.jdt.LSJavaSemanticTokensProvider.computeSemanticTokens(LSJavaSemanticTokensProvider.java:68)
+	at org.eclipse.jdt.internal.ui.javaeditor.SemanticHighlightingReconciler.getContributedSemanticTokens(SemanticHighlightingReconciler.java:423)
+	at org.eclipse.jdt.internal.ui.javaeditor.SemanticHighlightingReconciler.reconciled(SemanticHighlightingReconciler.java:470)
+	at org.eclipse.jdt.internal.ui.javaeditor.CompilationUnitEditor.reconciled(CompilationUnitEditor.java:1674)
+	at org.eclipse.jdt.internal.ui.text.java.JavaReconcilingStrategy.reconciled(JavaReconcilingStrategy.java:228)
+	at org.eclipse.jdt.internal.ui.text.JavaCompositeReconcilingStrategy.reconciled(JavaCompositeReconcilingStrategy.java:171)
+	at org.eclipse.jdt.internal.ui.text.JavaCompositeReconcilingStrategy.reconcile(JavaCompositeReconcilingStrategy.java:115)
+	at org.eclipse.jface.text.reconciler.MonoReconciler.process(MonoReconciler.java:78)
+	at org.eclipse.jface.text.reconciler.AbstractReconciler$BackgroundThread.run(AbstractReconciler.java:207)
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:29.351
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=1, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:29.591
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=2, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:29.826
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:30.629
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:30.954
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:31.641
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:32.019
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:32.564
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:33.216
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:33.862
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:34.363
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:34.647
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:35.286
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:35.858
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:36.081
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:36.885
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:37.528
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:38.300
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:38.878
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:39.276
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:41.845
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:42.117
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:42.850
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:43.722
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:44.246
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:44.350
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:44.748
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:45.260
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:45.474
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:45.751
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:46.258
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:46.493
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:47.336
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:48.102
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:48.243
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:48.328
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:48.672
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:49.001
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:49.695
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:49.782
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:50.596
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:51.878
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:53.703
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:57.781
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:58.796
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:54:59.464
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:02.639
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:07.981
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:08.465
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:29.428
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:30.669
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:31.970
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:32.601
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:33.457
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:34.696
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:35.725
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:37.487
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:39.263
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:39.783
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:40.837
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:41.367
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:42.435
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:42.952
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=291, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:46.627
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:50.533
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:52.113
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:53.074
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:53.598
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:54.125
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:54.959
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:55.451
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:56.453
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:55:58.635
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:56:00.200
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:56:00.709
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:56:01.223
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 13:56:04.473
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:04:46.715
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:04:46.716
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=370, length=5, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:04:50.411
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:04:50.412
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=370, length=5, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:04:50.412
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=392, length=8, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:04:52.465
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:04:52.465
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=370, length=5, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:04:52.466
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=392, length=8, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-08-15 14:09:50.871
+!MESSAGE Could not resolve completion items due to timeout after 500 milliseconds in `completionItem/resolve`
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.eclipse.lsp4e.operations.completion.LSCompletionProposal.resolveItem(LSCompletionProposal.java:398)
+	at org.eclipse.lsp4e.operations.completion.LSCompletionProposal.getAdditionalProposalInfo(LSCompletionProposal.java:364)
+	at org.eclipse.jface.text.contentassist.AdditionalInfoController$Timer$2$1.run(AdditionalInfoController.java:116)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-08-15 14:53:03.131
+!MESSAGE Javadoc unavailable. Failed to obtain it.
+!STACK 0
+java.lang.InterruptedException
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:386)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2096)
+	at org.eclipse.lsp4e.jdt.LSJavaHoverProvider.getHoverInfo2(LSJavaHoverProvider.java:66)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:165)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:131)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavaEditorTextHoverProxy.getHoverInfo2(JavaEditorTextHoverProxy.java:89)
+	at org.eclipse.jface.text.TextViewerHoverManager$1.run(TextViewerHoverManager.java:155)
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-08-15 14:53:03.477
+!MESSAGE Timed out after waiting for 300ms for semantic tokens from Language Servers
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.eclipse.lsp4e.jdt.LSJavaSemanticTokensProvider.computeSemanticTokens(LSJavaSemanticTokensProvider.java:68)
+	at org.eclipse.jdt.internal.ui.javaeditor.SemanticHighlightingReconciler.getContributedSemanticTokens(SemanticHighlightingReconciler.java:423)
+	at org.eclipse.jdt.internal.ui.javaeditor.SemanticHighlightingReconciler.reconciled(SemanticHighlightingReconciler.java:470)
+	at org.eclipse.jdt.internal.ui.javaeditor.CompilationUnitEditor.reconciled(CompilationUnitEditor.java:1674)
+	at org.eclipse.jdt.internal.ui.text.java.JavaReconcilingStrategy.reconciled(JavaReconcilingStrategy.java:228)
+	at org.eclipse.jdt.internal.ui.text.JavaCompositeReconcilingStrategy.reconciled(JavaCompositeReconcilingStrategy.java:171)
+	at org.eclipse.jdt.internal.ui.text.JavaCompositeReconcilingStrategy.reconcile(JavaCompositeReconcilingStrategy.java:115)
+	at org.eclipse.jface.text.reconciler.MonoReconciler.process(MonoReconciler.java:78)
+	at org.eclipse.jface.text.reconciler.AbstractReconciler$BackgroundThread.run(AbstractReconciler.java:207)
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:13.501
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=1, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:14.003
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=3, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:14.578
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=2, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:14.803
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=1, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:15.595
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=3, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:16.716
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:17.976
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:21.086
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:21.609
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:23.313
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:23.832
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:24.383
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:27.370
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:28.201
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:32.771
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:34.821
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:35.662
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:37.106
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:37.830
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:37.831
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=368, length=1, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:38.810
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:38.811
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=368, length=1, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:39.082
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:54:39.083
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=368, length=3, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:20.680
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:20.681
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=367, length=3, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:20.830
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:20.839
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=366, length=3, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:21.189
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:21.851
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:22.166
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:22.166
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=367, length=3, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:22.980
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:22.981
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=367, length=3, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:23.133
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:23.134
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=368, length=3, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:23.404
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:23.404
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=370, length=3, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:24.157
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:24.728
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:34.095
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:34.096
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=378, length=3, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:34.748
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:34.749
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=378, length=3, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:46.738
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=348, length=4, tokenType=CLASS]
+
+!ENTRY org.eclipse.jdt.ui 4 10001 2025-08-15 14:55:46.738
+!MESSAGE Cannot find semantic highlighting for SemanticToken[ofset=378, length=3, tokenType=PARAMETER_VARIABLE]
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-08-15 17:06:44.914
+!MESSAGE Could not resolve completion items due to timeout after 500 milliseconds in `completionItem/resolve`
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.eclipse.lsp4e.operations.completion.LSCompletionProposal.resolveItem(LSCompletionProposal.java:398)
+	at org.eclipse.lsp4e.operations.completion.LSCompletionProposal.getAdditionalProposalInfo(LSCompletionProposal.java:364)
+	at org.eclipse.jface.text.contentassist.AdditionalInfoController$Timer$2$1.run(AdditionalInfoController.java:116)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-08-15 17:06:46.653
+!MESSAGE Could not resolve completion items due to timeout after 500 milliseconds in `completionItem/resolve`
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.eclipse.lsp4e.operations.completion.LSCompletionProposal.resolveItem(LSCompletionProposal.java:398)
+	at org.eclipse.lsp4e.operations.completion.LSCompletionProposal.getAdditionalProposalInfo(LSCompletionProposal.java:364)
+	at org.eclipse.jface.text.contentassist.AdditionalInfoController$Timer$2$1.run(AdditionalInfoController.java:116)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 4 0 2025-08-15 17:20:34.877
+!MESSAGE Cannot invoke "org.eclipse.jdt.core.IClasspathEntry.getPath()" because the return value of "org.springframework.tooling.jdt.ls.commons.classpath.ClasspathUtil.getJreContainer(org.eclipse.jdt.core.IClasspathEntry[])" is null
+!STACK 0
+java.lang.NullPointerException: Cannot invoke "org.eclipse.jdt.core.IClasspathEntry.getPath()" because the return value of "org.springframework.tooling.jdt.ls.commons.classpath.ClasspathUtil.getJreContainer(org.eclipse.jdt.core.IClasspathEntry[])" is null
+	at org.springframework.tooling.jdt.ls.commons.classpath.ClasspathUtil.resolve(ClasspathUtil.java:98)
+	at org.springframework.tooling.jdt.ls.commons.classpath.SendClasspathNotificationsJob.run(SendClasspathNotificationsJob.java:130)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.lsp4e 4 0 2025-08-15 17:20:58.864
+!MESSAGE Unexpected null value present!
+!STACK 0
+java.lang.IllegalStateException: Unexpected null value present!
+	at org.eclipse.lsp4e.internal.NullSafetyHelper.castNonNull(NullSafetyHelper.java:36)
+	at org.eclipse.lsp4e.operations.semanticTokens.SemanticTokensClient.requestFullSemanticTokens(SemanticTokensClient.java:45)
+	at org.eclipse.lsp4e.operations.semanticTokens.SemanticHighlightReconcilerStrategy.fullReconcile(SemanticHighlightReconcilerStrategy.java:239)
+	at org.eclipse.lsp4e.operations.semanticTokens.SemanticHighlightReconcilerStrategy.initialReconcile(SemanticHighlightReconcilerStrategy.java:258)
+	at org.eclipse.ui.internal.genericeditor.CompositeReconcilerStrategy.initialReconcile(CompositeReconcilerStrategy.java:48)
+	at org.eclipse.jface.text.reconciler.Reconciler.initialProcess(Reconciler.java:223)
+	at org.eclipse.jface.text.reconciler.AbstractReconciler$BackgroundThread.run(AbstractReconciler.java:177)
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-08-15 17:20:59.671
+!MESSAGE The given URI https://jakarta.ee/xml/ns/jakartaee/application-client_9.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-08-15 17:20:59.672
+!MESSAGE The given URI https://jakarta.ee/xml/ns/jakartaee/jobXML_2_0.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-08-15 17:20:59.673
+!MESSAGE The given URI https://jakarta.ee/xml/ns/jakartaee/beans_3_0.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-08-15 17:20:59.675
+!MESSAGE The given URI https://jakarta.ee/xml/ns/jaxb/bindingschema_3_0.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-08-15 17:20:59.680
+!MESSAGE The given URI https://jakarta.ee/xml/ns/validation/validation-configuration-3.0.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-08-15 17:20:59.682
+!MESSAGE The given URI http://xmlns.jcp.org/xml/ns/javaee/web-facesconfig_2_1.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-08-15 17:25:01.734
+!MESSAGE Could not resolve completion items due to timeout after 500 milliseconds in `completionItem/resolve`
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.eclipse.lsp4e.operations.completion.LSCompletionProposal.resolveItem(LSCompletionProposal.java:398)
+	at org.eclipse.lsp4e.operations.completion.LSCompletionProposal.getAdditionalProposalInfo(LSCompletionProposal.java:364)
+	at org.eclipse.jface.text.contentassist.AdditionalInfoController$Timer$2$1.run(AdditionalInfoController.java:116)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-08-15 17:25:02.707
+!MESSAGE Could not resolve completion items due to timeout after 500 milliseconds in `completionItem/resolve`
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.eclipse.lsp4e.operations.completion.LSCompletionProposal.resolveItem(LSCompletionProposal.java:398)
+	at org.eclipse.lsp4e.operations.completion.LSCompletionProposal.getAdditionalProposalInfo(LSCompletionProposal.java:364)
+	at org.eclipse.jface.text.contentassist.AdditionalInfoController$Timer$2$1.run(AdditionalInfoController.java:116)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.lsp4e 4 0 2025-08-15 17:33:57.957
+!MESSAGE Unexpected null value present!
+!STACK 0
+java.lang.IllegalStateException: Unexpected null value present!
+	at org.eclipse.lsp4e.internal.NullSafetyHelper.castNonNull(NullSafetyHelper.java:36)
+	at org.eclipse.lsp4e.operations.semanticTokens.SemanticTokensClient.requestFullSemanticTokens(SemanticTokensClient.java:45)
+	at org.eclipse.lsp4e.operations.semanticTokens.SemanticHighlightReconcilerStrategy.fullReconcile(SemanticHighlightReconcilerStrategy.java:239)
+	at org.eclipse.lsp4e.operations.semanticTokens.SemanticHighlightReconcilerStrategy.initialReconcile(SemanticHighlightReconcilerStrategy.java:258)
+	at org.eclipse.ui.internal.genericeditor.CompositeReconcilerStrategy.initialReconcile(CompositeReconcilerStrategy.java:48)
+	at org.eclipse.jface.text.reconciler.Reconciler.initialProcess(Reconciler.java:223)
+	at org.eclipse.jface.text.reconciler.AbstractReconciler$BackgroundThread.run(AbstractReconciler.java:177)
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-08-15 17:34:19.994
+!MESSAGE Could not get hover region due to timeout after 1000 milliseconds
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.eclipse.lsp4e.operations.hover.LSPTextHover.getHoverRegion(LSPTextHover.java:151)
+	at org.eclipse.ui.internal.genericeditor.hover.CompositeTextHover.getHoverRegion(CompositeTextHover.java:101)
+	at org.eclipse.jface.text.TextViewerHoverManager.computeInformation(TextViewerHoverManager.java:128)
+	at org.eclipse.jface.text.AbstractInformationControlManager.doShowInformation(AbstractInformationControlManager.java:1101)
+	at org.eclipse.jface.text.AbstractHoverInformationControlManager$MouseTracker.mouseHover(AbstractHoverInformationControlManager.java:511)
+	at org.eclipse.swt.widgets.TypedListener.handleEvent(TypedListener.java:246)
+	at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:91)
+	at org.eclipse.swt.widgets.Display.sendEvent(Display.java:4321)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1208)
+	at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4119)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3707)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1151)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:668)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:576)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:178)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:208)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:670)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:607)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1492)
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-08-15 17:34:21.012
+!MESSAGE Could not get hover information due to timeout after 1000 milliseconds
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.eclipse.lsp4e.operations.hover.LSPTextHover.getHoverInfo(LSPTextHover.java:73)
+	at org.eclipse.ui.internal.genericeditor.hover.CompositeTextHover.getHoverInfo2(CompositeTextHover.java:60)
+	at org.eclipse.jface.text.TextViewerHoverManager$1.run(TextViewerHoverManager.java:155)
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-08-15 17:34:27.714
+!MESSAGE Could not get hover region due to timeout after 1000 milliseconds
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.eclipse.lsp4e.operations.hover.LSPTextHover.getHoverRegion(LSPTextHover.java:151)
+	at org.eclipse.ui.internal.genericeditor.hover.CompositeTextHover.getHoverRegion(CompositeTextHover.java:101)
+	at org.eclipse.jface.text.TextViewerHoverManager.computeInformation(TextViewerHoverManager.java:128)
+	at org.eclipse.jface.text.AbstractInformationControlManager.doShowInformation(AbstractInformationControlManager.java:1101)
+	at org.eclipse.jface.text.AbstractHoverInformationControlManager$MouseTracker.mouseHover(AbstractHoverInformationControlManager.java:511)
+	at org.eclipse.swt.widgets.TypedListener.handleEvent(TypedListener.java:246)
+	at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:91)
+	at org.eclipse.swt.widgets.Display.sendEvent(Display.java:4321)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1208)
+	at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4119)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3707)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1151)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:668)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:576)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:178)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:208)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:670)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:607)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1492)
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-08-15 17:38:12.525
+!MESSAGE Timed out after waiting for 300ms for semantic tokens from Language Servers
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.eclipse.lsp4e.jdt.LSJavaSemanticTokensProvider.computeSemanticTokens(LSJavaSemanticTokensProvider.java:68)
+	at org.eclipse.jdt.internal.ui.javaeditor.SemanticHighlightingReconciler.getContributedSemanticTokens(SemanticHighlightingReconciler.java:423)
+	at org.eclipse.jdt.internal.ui.javaeditor.SemanticHighlightingReconciler.reconciled(SemanticHighlightingReconciler.java:470)
+	at org.eclipse.jdt.internal.ui.javaeditor.CompilationUnitEditor.reconciled(CompilationUnitEditor.java:1674)
+	at org.eclipse.jdt.internal.ui.text.java.JavaReconcilingStrategy.reconciled(JavaReconcilingStrategy.java:228)
+	at org.eclipse.jdt.internal.ui.text.JavaCompositeReconcilingStrategy.reconciled(JavaCompositeReconcilingStrategy.java:171)
+	at org.eclipse.jdt.internal.ui.text.JavaCompositeReconcilingStrategy.reconcile(JavaCompositeReconcilingStrategy.java:115)
+	at org.eclipse.jface.text.reconciler.MonoReconciler.process(MonoReconciler.java:78)
+	at org.eclipse.jface.text.reconciler.AbstractReconciler$BackgroundThread.run(AbstractReconciler.java:207)
+
+!ENTRY org.eclipse.lsp4e 4 0 2025-08-15 17:46:22.747
+!MESSAGE Unexpected null value present!
+!STACK 0
+java.lang.IllegalStateException: Unexpected null value present!
+	at org.eclipse.lsp4e.internal.NullSafetyHelper.castNonNull(NullSafetyHelper.java:36)
+	at org.eclipse.lsp4e.operations.semanticTokens.SemanticTokensClient.requestFullSemanticTokens(SemanticTokensClient.java:45)
+	at org.eclipse.lsp4e.operations.semanticTokens.SemanticHighlightReconcilerStrategy.fullReconcile(SemanticHighlightReconcilerStrategy.java:239)
+	at org.eclipse.lsp4e.operations.semanticTokens.SemanticHighlightReconcilerStrategy.initialReconcile(SemanticHighlightReconcilerStrategy.java:258)
+	at org.eclipse.ui.internal.genericeditor.CompositeReconcilerStrategy.initialReconcile(CompositeReconcilerStrategy.java:48)
+	at org.eclipse.jface.text.reconciler.Reconciler.initialProcess(Reconciler.java:223)
+	at org.eclipse.jface.text.reconciler.AbstractReconciler$BackgroundThread.run(AbstractReconciler.java:177)

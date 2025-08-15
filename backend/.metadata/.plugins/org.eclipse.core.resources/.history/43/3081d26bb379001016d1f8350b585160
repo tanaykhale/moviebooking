@@ -1,0 +1,7 @@
+spring.application.name=user-service
+
+spring.datasource.url=jdbc:mysql://localhost:3306/moviedb
+spring.datasource.username=root
+spring.datasource.password=Arrow1@123
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true

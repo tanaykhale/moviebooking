@@ -1,0 +1,22 @@
+package com.example.demo.entity;
+
+import java.time.LocalDate;
+
+
+public class Movie {
+
+	int movieid;
+	
+	String title;
+	
+	String description;
+	
+	int duration;
+	
+	String lang;
+	
+	String genre;
+	
+	LocalDate releasedate;
+	
+}
